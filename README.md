@@ -2,7 +2,7 @@
 
 VariCAT is a database of 1,728 photographs of everyday scenes into which objects were inserted with generative AI. The objects vary systematically in category, color, scene, location, and exemplar, so the images can be used in visual search and scene-perception experiments that require controlled variation of these properties.
 
-This repository includes data and analysis files for the *Frontiers in Psychology: Cognition* article by Ariel M. Alvarez and Arryn Robbins. [AUTHORS: add full citation and DOI once published]
+This repository includes data and analysis files for the *Frontiers in Psychology: Cognition* article by Ariel M. Alvarez and Arryn Robbins.
 
 **Download the image database and experiment scripts:** https://drive.google.com/drive/folders/1K1tPBMbczNQ8qUiFVFzLtYNSb1m4D6GX?usp=sharing
 
@@ -77,12 +77,7 @@ Each image was rated by 14–20 participants (median 18). Image means were relia
 
 ## Citation
 
-If you use VariCAT, please cite: [AUTHORS: add citation]
-
-## License
-
-[AUTHORS: add license, e.g., CC BY 4.0 for images and data]
+TBA
 
 ## Contact
-
-[AUTHORS: add contact]
+Dr. Ariel Alvarez, alvareza@neumann.edu
